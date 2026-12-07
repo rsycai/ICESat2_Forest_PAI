@@ -7,7 +7,7 @@
     <profile id="earthdata" adapter="nasa.earthdata">
       <parameters>
         <parameter name="token_env" value="EARTHDATA_TOKEN" public="true"/>
-        <parameter name="token" value=""/>
+        <parameter name="token" value="eyJ0eXAiOiJKV1QiLCJvcmlnaW4iOiJFYXJ0aGRhdGEgTG9naW4iLCJzaWciOiJlZGxqd3RwdWJrZXlfb3BzIiwiYWxnIjoiUlMyNTYifQ.eyJ0eXBlIjoiVXNlciIsInVpZCI6InN5Y2FpOTMzIiwic3ViIjoic3ljYWk5MzMiLCJleHAiOjE4MDEyOTIyNTEsImlhdCI6MTc5NjEwODI1MSwiaXNzIjoiaHR0cHM6Ly91cnMuZWFydGhkYXRhLm5hc2EuZ292IiwiaWRlbnRpdHlfcHJvdmlkZXIiOiJlZGxfb3BzIiwiYWNyIjoiZWRsIiwiYXNzdXJhbmNlX2xldmVsIjozfQ.cW33wzBf5R2DwgjXWp6M-oPL1b_hts7sl4nliJTVzgFxPJ0lna_wvoGDxZ84U6oMyElVw6l9yrPkmW9AFpctnp4Q2PnSVRCHqOcdg1sgnN4rT6iCAH_IFR2Rbn2cuRh3l6bIijnASlDBysbxYrhy9Sgu4zoV-Z6WoaXzmrWsyH0tBAPTRCmLhAdq-o7pexULvH__lT6puDpL0hZoL2rrq2Jj49LKjACdWPCLD6K2RuXDN37GesQ8W2qUO-xT1Gbn3aq9RySJBjXd4H6rfCmYjo4AcEzpMYTqSDsrmtadpbfhFvli9c3ZlsjPup56czCcP2DaZPF-lM31NtZlbKbReA"/>
       </parameters>
     </profile>
   </authentication>

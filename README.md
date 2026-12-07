@@ -1,6 +1,29 @@
 # ICESat2_Forest_PAI
 
-Standalone computation and download workflow. Inputs are paired ATL03/ATL08 HDF5 granules and a MODIS IGBP landcover GeoTIFF. G(0) is fixed at 0.5. The final HDF5 product retains forest classes 1-5 and QA 0-5 by default.
+This repository is the standalone processing code that generates the **Global Forest Plant Area Index (PAI) Dataset Derived from ICESat-2 Photon-Counting LiDAR** (Hu et al., 2026). Inputs are paired ATL03/ATL08 HDF5 granules and a MODIS IGBP landcover GeoTIFF.
+
+If you use this code or the resulting dataset, please cite it as described in [How to Cite](#how-to-cite).
+
+## How to Cite
+
+If you use this dataset, please cite it as follows:
+
+> Hu, R., Cai, S., Guo, D., Chen, Y., Xing, Y., Song, X., Yan, G., & Wang, Y. (2026). *Global Forest Plant Area Index (PAI) Dataset Derived from ICESat-2 Photon-Counting LiDAR* (Version 1.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.24678942
+
+**BibTeX:**
+
+```bibtex
+@misc{hu2026global,
+  author       = {Hu, Ronghai and Cai, Shiyu and Guo, Da and Chen, Yuan and Xing, Yuzhen and Song, Xiaoning and Yan, Guangjian and Wang, Yanfen},
+  title        = {Global Forest Plant Area Index (PAI) Dataset Derived from ICESat-2 Photon-Counting LiDAR},
+  year         = {2026},
+  version      = {1.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24678942},
+  url          = {https://doi.org/10.5281/zenodo.24678942},
+  note         = {Dataset}
+}
+```
 
 ## Build
 
@@ -59,8 +82,7 @@ The workflow loads the bundled YAML regardless of the working directory. Use `--
 
 ## Validation and publication
 
-Release packaging, NASA download, automatic pairing, and final-product generation have been tested on one real ATL03/ATL08 pair (2020-01-01). The product contains 269 rows across six beams and matches the local-input run dataset for dataset. Broader scientific validation remains pending. Add the paper citation and author information before publication. Do not commit credentials or downloaded datasets.
-
+Release packaging, NASA download, automatic pairing, and final-product generation have been tested on one real ATL03/ATL08 pair (2020-01-01). The product contains 269 rows across six beams and is consistent with the local-input run, dataset by dataset. Broader scientific validation remains pending. Add the paper citation and author information before publication. Do not commit credentials or downloaded datasets.
 
 ## License
 
