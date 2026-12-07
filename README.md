@@ -8,13 +8,13 @@ If you use this code or the resulting dataset, please cite it as described in [H
 
 If you use this dataset, please cite it as follows:
 
-> Hu, R., Cai, S., Guo, D., Chen, Y., Xing, Y., Song, X., Yan, G., & Wang, Y. (2026). *Global Forest Plant Area Index (PAI) Dataset Derived from ICESat-2 Photon-Counting LiDAR* (Version 1.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.24678942
+> HU, R., Cai, S., Guo, D., Chen, Y., Xing, Y., Song, X., Yan, G., & Wang, Y. (2026). *Global Forest Plant Area Index (PAI) Dataset Derived from ICESat-2 Photon-Counting LiDAR* (Version 1.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.24678942
 
 **BibTeX:**
 
 ```bibtex
 @misc{hu2026global,
-  author       = {Hu, Ronghai and Cai, Shiyu and Guo, Da and Chen, Yuan and Xing, Yuzhen and Song, Xiaoning and Yan, Guangjian and Wang, Yanfen},
+  author       = {HU, Ronghai and Cai, Shiyu and Guo, Da and Chen, Yuan and Xing, Yuzhen and Song, Xiaoning and Yan, Guangjian and Wang, Yanfen},
   title        = {Global Forest Plant Area Index (PAI) Dataset Derived from ICESat-2 Photon-Counting LiDAR},
   year         = {2026},
   version      = {1.0},
