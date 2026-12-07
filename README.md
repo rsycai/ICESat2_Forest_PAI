@@ -1,6 +1,6 @@
 # ICESat2_Forest_PAI
 
-This repository is the standalone processing code that generates the **Global Forest Plant Area Index (PAI) Dataset Derived from ICESat-2 Photon-Counting LiDAR** (Hu et al., 2026). Inputs are paired ATL03/ATL08 HDF5 granules and a MODIS IGBP landcover GeoTIFF.
+This repository is the standalone processing code that generates the **Global Forest Plant Area Index (PAI) Dataset Derived from ICESat-2 Photon-Counting LiDAR** (HU et al., 2026). Inputs are paired ATL03/ATL08 HDF5 granules and a MODIS IGBP landcover GeoTIFF.
 
 If you use this code or the resulting dataset, please cite it as described in [How to Cite](#how-to-cite).
 
